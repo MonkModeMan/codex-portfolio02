@@ -23,6 +23,10 @@ WordPress運用では、本体・PHP・プラグイン・テーマ・バック�
 - SQLite Driver: better-sqlite3
 - Styling: CSS ModulesではなくグローバルCSSで最小構成
 
+## Screenshot
+
+![WP Maintenance Ledger app screen](output/playwright/app-home.png)
+
 ## Architecture
 
 ```text
@@ -74,6 +78,23 @@ Build:
 
 ```bash
 npm run build
+```
+
+## Local Auto Start
+
+Windowsログオン時にローカルアプリを起動したい場合は、次のスクリプトを使います。
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\dev\codex\portfolio02\scripts\start-portfolio02.ps1
+```
+
+この環境では、ユーザーの Startup フォルダに `portfolio02-startup.cmd` を作成し、ログオン時に `http://127.0.0.1:4181/` が起動するようにしています。
+
+起動ログ:
+
+```text
+logs/portfolio02-next.out.log
+logs/portfolio02-next.err.log
 ```
 
 ## Portfolio Point

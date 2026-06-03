@@ -7,3 +7,5 @@ data/*.db-shm
 data/*.db-wal
 .env*.local
 npm-debug.log*
+logs
+.playwright-cli
